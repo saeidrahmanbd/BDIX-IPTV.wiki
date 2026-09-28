@@ -233,6 +233,18 @@ The project automatically checks channel identity, duplicate URLs, metadata cons
 
 **Saeid Rahman** · BDIX-IPTV is a personal IPTV organization and playlist-maintenance project focused on structured, usable and maintainable playlist documentation.
 
+
+## 📬 Contact & Support
+
+Found a broken stream, incorrect channel information, missing logo, EPG problem, or have a suggestion?
+
+- 🐞 [Report an Issue](https://github.com/saeidrahmanbd/BDIX-IPTV/issues)
+- 💬 [Start a Discussion](https://github.com/saeidrahmanbd/BDIX-IPTV/discussions)
+- 📧 [Email Saeid Rahman](mailto:saeidrahman.mkt@gmail.com)
+- 📘 [Facebook](https://www.facebook.com/saeid.rahman.sr)
+- 👤 [GitHub Profile](https://github.com/saeidrahmanbd)
+
+
 ## ⚠️ Disclaimer
 
 This repository does **not host or retransmit television channels or video content**. Stream availability and third-party programme information may change without notice. Users are responsible for ensuring that their use of any stream complies with applicable laws and the terms of relevant service providers.

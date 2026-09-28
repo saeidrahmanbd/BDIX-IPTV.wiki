@@ -32,3 +32,13 @@
 
 **🖥️ Playlist Studio**  
 [Latest Release](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)
+
+
+### 📬 CONTACT & SUPPORT
+
+- [📬 Contact & Support](Contact-Support)
+- [🐞 Report an Issue](https://github.com/saeidrahmanbd/BDIX-IPTV/issues)
+- [💬 Discussions](https://github.com/saeidrahmanbd/BDIX-IPTV/discussions)
+- [📧 Email](mailto:saeidrahman.mkt@gmail.com)
+- [📘 Facebook](https://www.facebook.com/saeid.rahman.sr)
+- [👤 Maintainer](https://github.com/saeidrahmanbd)
