@@ -1,58 +1,85 @@
-# 📺 Saeid Rahman — BDIX-IPTV Wiki
+<p align="center">
+  <img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/Saeid%20Rahman.png" alt="Saeid Rahman BDIX-IPTV Wiki" width="100%">
+</p>
+
+# 📘 Welcome to the Saeid Rahman BDIX-IPTV Wiki
 
 > 🇧🇩 **Bangladesh & India IPTV Hub**  
 > Curated live TV • HD channels • Organized playlists • Channel logos • Backup streams
 
----
-
-## 📘 Welcome
-
-Welcome to the official **Saeid Rahman BDIX-IPTV Wiki**.
-
-This wiki explains how to use the playlist, understand its channel structure, choose compatible IPTV players, use backup streams, and understand how the playlist is maintained.
-
-The project focuses on a **clean, organized and continuously maintained IPTV playlist** rather than simply collecting as many stream links as possible.
+This wiki is the user guide and technical reference for the **BDIX-IPTV** playlist. It explains how to load the playlist, understand its organization, use backup streams, work with Playlist Studio, and understand how the project is maintained.
 
 ---
 
 ## 🚀 Quick Start
 
-### 📡 Main Playlist
+<table>
+<tr>
+<td width="72%">
 
-Copy the latest M3U playlist URL into your IPTV application:
+### 📡 Playlist URL
+
+Copy the latest M3U URL into your IPTV player:
 
 ```text
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u
 ```
 
-Use it as an **M3U Playlist / Remote Playlist / URL Playlist**, depending on your IPTV player.
+Use it as an **M3U Playlist / Remote Playlist / URL Playlist**.
 
-> 💡 **Tip:** Use the raw playlist URL instead of downloading a local copy so your player can receive playlist updates.
+**Tip:** Use the remote URL rather than an old downloaded copy so your player can retrieve playlist updates.
 
----
+</td>
+<td width="28%" align="center">
 
-## 🖥️ Playlist Studio
+### 🔗 Open Playlist
 
-**Playlist Studio** is the companion Windows application for viewing, editing, organizing and playing IPTV playlists.
+**[📺 Main M3U Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u)**
 
-### Current version: **v2.8.2**
-
-- 🪟 Windows portable application
-- ▶️ Play IPTV streams
-- 🗂️ Organize and edit playlists
-- 🏷️ Manage channel names, IDs and groups
-- 🖼️ Manage channel logos
-- 🔎 Find duplicate/dead stream entries
-- 📡 Check and verify streams
-- 💾 Export cleaned playlists
-
-**[⬇️ Download Playlist Studio v2.8.2](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)** · **[📋 View all releases](https://github.com/saeidrahmanbd/BDIX-IPTV/releases)**
-
-![Playlist Studio](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/Playlist-Studio-screenshot.png)
+</td>
+</tr>
+</table>
 
 ---
 
-## 🗂️ Playlist Structure
+## 🖥️ Playlist Studio — v2.8.2
+
+<table>
+<tr>
+<td width="38%" valign="top">
+
+### Windows IPTV Toolkit
+
+**Playlist Studio** is the companion Windows application for managing and playing M3U playlists.
+
+- ✅ View and play channels
+- ✅ Organize playlists
+- ✅ Manage categories and logos
+- ✅ Find duplicate/dead streams
+- ✅ Scan and verify streams
+- ✅ Export cleaned playlists
+
+**[⬇️ Download Latest Release](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)**  
+**[📋 View All Releases](https://github.com/saeidrahmanbd/BDIX-IPTV/releases)**
+
+</td>
+<td width="62%" align="center">
+
+<img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/Playlist-Studio-screenshot.png" alt="Playlist Studio v2.8.2" width="100%">
+
+*Playlist Studio v2.8.2 — manage, edit and play your IPTV playlist.*
+
+</td>
+</tr>
+</table>
+
+---
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## 📁 Playlist Structure
 
 The playlist is organized into practical channel groups for easier navigation.
 
@@ -72,43 +99,50 @@ The playlist is organized into practical channel groups for easier navigation.
 | | Religious (Islamic only) |
 | | Lifestyle |
 
-> 🔁 Selected channels may contain additional **Backup** streams so another source can be tried when the primary stream is unavailable.
+> 🔁 Selected channels may contain additional **Backup** streams.
+
+</td>
+<td width="50%" valign="top">
+
+## ⚙️ Playlist Features
+
+- 🟢 Organized channel categories
+- 🟢 Clean and consistent metadata
+- 🟢 Stable channel identities
+- 🟢 Multiple stream sources where useful
+- 🟢 Duplicate stream cleanup
+- 🟢 Local PNG channel logos
+- 🟢 Regular stream maintenance
+- 🟢 Bangladesh / India / international content
+- 🟢 New-channel review before integration
+- 🟢 EPG coverage improvement
+- 🟢 Automated playlist auditing
+- 🟢 Protection of curated primary entries
+
+</td>
+</tr>
+</table>
 
 ---
 
-## ✨ Playlist Features
-
-- 🧹 Clean and consistent channel metadata
-- 🗂️ Organized channel categories
-- 🏷️ Stable channel IDs and names
-- 🔁 Multiple stream sources where useful
-- 🚫 Duplicate stream cleanup
-- 🖼️ Repository-hosted PNG channel logos
-- 📡 Regular stream and URL maintenance
-- 🇧🇩 Bangladesh channels kept in a dedicated category
-- 🇮🇳 Indian channels organized by language/region
-- 🆕 New channel candidates reviewed before integration
-- 🗓️ EPG coverage improved as suitable sources are found
-- 🔍 Automated playlist auditing
-- 🛡️ Protection of curated primary entries
-
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ## ▶️ Compatible IPTV Players
 
-The playlist uses standard M3U formatting and is intended for compatible IPTV applications, including:
+The playlist follows standard M3U formatting and can be used with compatible applications such as:
 
 **XCIPTV · TiviMate · OTT Navigator · IPTV Smarters · VLC · Kodi · PotPlayer · MPV · Lazy IPTV**
 
-Player behaviour and stream compatibility can vary between applications, devices and networks.
+Player behaviour may vary by device, application and network.
 
----
+</td>
+<td width="50%" valign="top">
 
 ## 🔁 Backup Streams
 
-Some channels have multiple stream sources.
-
-Example:
+Some channels contain multiple stream sources:
 
 ```text
 Channel Name [1]
@@ -116,43 +150,50 @@ Channel Name [2] [Backup 1]
 Channel Name [3] [Backup 2]
 ```
 
-Backup entries are intended as **alternative sources for the same channel**.
+These are alternative sources for the **same channel**.
 
-If the primary stream does not work, try an available backup stream.
+The automatic updater is intentionally **backup-only** and does not use a stream URL alone as channel identity.
 
-> The automatic updater is designed to be **backup-only**. It does not freely add unrelated channels or treat a stream URL as a channel identity.
+</td>
+</tr>
+</table>
 
 ---
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ## 🖼️ Channel Logos
 
-Channel logos are maintained locally inside the repository whenever a reliable logo is available.
+Maintained logos are stored locally in the repository whenever a reliable source is available.
 
-Current logo policy:
-
-- ✅ Repository-hosted logos
 - ✅ PNG format
-- ✅ No external logo URLs in the maintained playlist
-- ✅ Logo references checked during maintenance
-- ✅ Ambiguous logo-name matches are not guessed automatically
+- ✅ Repository-hosted
+- ✅ No external logo URLs in maintained entries
+- ✅ Broken references checked
+- ✅ Logo integrity audited
+- ✅ Ambiguous matches are not guessed automatically
 
-This reduces broken-logo problems caused by third-party image hosting.
-
----
+</td>
+<td width="50%" valign="top">
 
 ## ⚠️ Stream Availability
 
-The playlist does **not** host or retransmit television channels.
+BDIX-IPTV does **not** host or retransmit television channels.
 
-Stream references come from third-party sources available on the internet. Therefore:
+Third-party stream sources may:
 
-- A stream may temporarily stop working.
-- URLs may expire or change.
-- Availability may depend on ISP or geography.
-- Different sources may have different stability.
-- A working stream today may not remain available permanently.
+- temporarily stop working
+- expire or change URL
+- be ISP/geography restricted
+- behave differently between players
 
-When suitable alternatives are available, unavailable streams may be replaced or supplemented with backup sources.
+Suitable alternatives may be added as backups.
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -160,36 +201,59 @@ When suitable alternatives are available, unavailable streams may be replaced or
 
 The playlist is continuously reviewed for:
 
-- 🔗 Dead or outdated stream URLs
+<table>
+<tr>
+<td width="50%" valign="top">
+
+- 🔗 Dead or outdated URLs
 - ♻️ Duplicate streams
 - 🏷️ Incorrect channel names
-- 🆔 Incorrect or conflicting channel IDs
+- 🆔 Conflicting channel IDs
 - 🗂️ Incorrect categories
-- 🖼️ Missing, broken or mismatched logos
-- 🌍 Incorrect country/channel identity
-- 🔀 Same-name / different-channel collisions
-- 📡 Stream availability
-- 📋 Metadata consistency
-- 🖼️ PNG logo integrity
+- 🖼️ Missing or broken logos
 
-A non-destructive audit also checks playlist identity, metadata conflicts, country/backup collisions and logo integrity before automated updates are committed.
+</td>
+<td width="50%" valign="top">
+
+- 🌍 Wrong country/channel identity
+- 🔀 Same-name collisions
+- 📋 Metadata conflicts
+- 📡 Stream availability
+- 🖼️ PNG logo integrity
+- 🛡️ Unexpected changes to protected entries
+
+</td>
+</tr>
+</table>
+
+> 🔍 A non-destructive audit checks channel identity, metadata conflicts, country/backup collisions and logo integrity before automated changes are committed.
 
 ---
 
-## 🧭 Wiki Pages
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Page | Purpose |
-|---|---|
-| 🚀 **Quick Start** | How to load the playlist |
-| 🔗 **Playlist URL** | Current M3U and playlist usage |
-| 🗂️ **Playlist Structure** | Categories and organization |
-| ✨ **Playlist Features** | What the playlist provides |
-| ▶️ **Compatible IPTV Players** | Recommended player types and setup |
-| 🔁 **Backup Streams** | How backup entries work |
-| 🖼️ **Channel Logos** | Logo policy and repository structure |
-| ⚠️ **Stream Availability** | Availability and troubleshooting |
-| 🛠️ **Maintenance** | Quality-control and update process |
-| ❓ **FAQ** | Common questions |
+## 📚 Wiki Pages
+
+- 🚀 [Quick Start](Quick-Start)
+- 🔗 [Playlist URL](Playlist-URL)
+- 📁 [Playlist Structure](Playlist-Structure)
+- ✨ [Playlist Features](Playlist-Features)
+- ▶️ [Compatible IPTV Players](Compatible-IPTV-Players)
+
+</td>
+<td width="50%" valign="top">
+
+- 🔁 [Backup Streams](Backup-Streams)
+- 🖼️ [Channel Logos](Channel-Logos)
+- ⚠️ [Stream Availability](Stream-Availability)
+- 🛠️ [Maintenance](Maintenance)
+- ❓ [FAQ](FAQ)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -213,9 +277,9 @@ Users are responsible for ensuring that their use of any stream complies with ap
 
 ### ⭐ Useful Links
 
-- [📦 BDIX-IPTV Repository](https://github.com/saeidrahmanbd/BDIX-IPTV)
-- [📺 Latest Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u)
-- [🖥️ Latest Playlist Studio Release](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)
-- [📋 All Releases](https://github.com/saeidrahmanbd/BDIX-IPTV/releases)
+**[📦 Repository](https://github.com/saeidrahmanbd/BDIX-IPTV)** ·
+**[📺 Latest Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u)** ·
+**[🖥️ Playlist Studio](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)** ·
+**[📋 All Releases](https://github.com/saeidrahmanbd/BDIX-IPTV/releases)**
 
-> **Last updated:** September 2026
+> **Last updated: September 2026**
