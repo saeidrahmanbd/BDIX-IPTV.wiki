@@ -236,20 +236,20 @@ The playlist is continuously reviewed for:
 
 ## 📚 Wiki Pages
 
-- 🚀 [Quick Start](Quick-Start)
-- 🔗 [Playlist URL](Playlist-URL)
-- 📁 [Playlist Structure](Playlist-Structure)
-- ✨ [Playlist Features](Playlist-Features)
-- ▶️ [Compatible IPTV Players](Compatible-IPTV-Players)
+- 🚀 [Quick Start](https://github.com/saeidrahmanbd/BDIX-IPTV/wiki/Quick-Start)
+- 🔗 [Playlist URL](https://github.com/saeidrahmanbd/BDIX-IPTV/wiki/Playlist-URL)
+- 📁 [Playlist Structure](https://github.com/saeidrahmanbd/BDIX-IPTV/wiki/Playlist-Structure)
+- ✨ [Playlist Features](https://github.com/saeidrahmanbd/BDIX-IPTV/wiki/Playlist-Features)
+- ▶️ [Compatible IPTV Players](https://github.com/saeidrahmanbd/BDIX-IPTV/wiki/Compatible-IPTV-Players)
 
 </td>
 <td width="50%" valign="top">
 
-- 🔁 [Backup Streams](Backup-Streams)
-- 🖼️ [Channel Logos](Channel-Logos)
-- ⚠️ [Stream Availability](Stream-Availability)
-- 🛠️ [Maintenance](Maintenance)
-- ❓ [FAQ](FAQ)
+- 🔁 [Backup Streams](https://github.com/saeidrahmanbd/BDIX-IPTV/wiki/Backup-Streams)
+- 🖼️ [Channel Logos](https://github.com/saeidrahmanbd/BDIX-IPTV/wiki/Channel-Logos)
+- ⚠️ [Stream Availability](https://github.com/saeidrahmanbd/BDIX-IPTV/wiki/Stream-Availability)
+- 🛠️ [Maintenance](https://github.com/saeidrahmanbd/BDIX-IPTV/wiki/Maintenance)
+- ❓ [FAQ](https://github.com/saeidrahmanbd/BDIX-IPTV/wiki/FAQ)
 
 </td>
 </tr>
