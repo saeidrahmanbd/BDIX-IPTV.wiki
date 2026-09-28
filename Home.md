@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/Saeid%20Rahman.png" alt="Saeid Rahman BDIX-IPTV Wiki" width="100%">
+  <img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/Saeid%20Rahman.png" alt="Saeid Rahman BDIX-IPTV Wiki" width="100%">
 </p>
 
 # 📡 BDIX-IPTV Live Project Dashboard
@@ -65,7 +65,7 @@ Copy this remote URL into your IPTV player's **M3U / Remote Playlist / URL Playl
 **[⬇️ Latest Release](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)** · **[📋 All Releases](https://github.com/saeidrahmanbd/BDIX-IPTV/releases)**
 
 </td><td width="62%" align="center">
-<img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/Playlist-Studio-screenshot.png" alt="Playlist Studio v2.8.2" width="100%">
+<img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/Playlist-Studio-screenshot.png" alt="Playlist Studio v2.8.2" width="100%">
 </td></tr></table>
 
 ---
