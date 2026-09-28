@@ -1,27 +1,34 @@
-## 📘 BDIX-IPTV Wiki
+## 📡 BDIX-IPTV
 
-- [🏠 Home](Home)
+- [🏠 Live Dashboard](Home)
 
-### 🚀 Getting Started
+### 🚀 GET STARTED
 - [Quick Start](Quick-Start)
 - [Playlist URL](Playlist-URL)
+- [Compatible IPTV Players](Compatible-IPTV-Players)
+- [🔐 Xtream Codes](Xtream-Codes)
+- [📡 EPG Guide](EPG-Guide)
+
+### 📺 PLAYLIST
 - [Playlist Structure](Playlist-Structure)
 - [Playlist Features](Playlist-Features)
-
-### 📺 Using the Playlist
-- [Compatible IPTV Players](Compatible-IPTV-Players)
 - [Backup Streams](Backup-Streams)
 - [Channel Logos](Channel-Logos)
 - [Stream Availability](Stream-Availability)
 
-### 🛠️ Maintenance
-- [Maintenance](Maintenance)
+### 🛠️ SUPPORT
+- [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
+
+### 📊 PROJECT
+- [Playlist Statistics](Playlist-Statistics)
+- [Maintenance](Maintenance)
+- [Changelog](Changelog)
 
 ---
 
-**Main Playlist**  
+**📺 Main Playlist**  
 [Open IPTV-Playlist.m3u](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u)
 
-**Playlist Studio**  
+**🖥️ Playlist Studio**  
 [Latest Release](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)
