@@ -1,256 +1,214 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/Saeid%20Rahman.png" alt="Saeid Rahman BDIX-IPTV Wiki" width="100%">
-</p>
-
 # 📡 BDIX-IPTV Live Project Dashboard
 
-> 🇧🇩 **Bangladesh & India IPTV Hub** · Curated live TV · Organized playlists · Backup streams · Local PNG logos
+<p align="center">
+  <img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/Saeid%20Rahman.png" alt="BDIX-IPTV — Bangladesh & India IPTV Hub" width="100%">
+</p>
 
-This Wiki is the user guide and operational dashboard for **BDIX-IPTV**. It combines quick access, project status, playlist documentation, player setup and maintenance information.
+> 🇧🇩 **Bangladesh & India IPTV Hub** · Curated live TV · Organized playlists · Backup streams · Local logos
 
-## 🟢 Project Status
-
-<table>
-<tr>
-<td width="25%" align="center"><b>📺 Playlist</b><br><a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u">Open latest M3U</a></td>
-<td width="25%" align="center"><b>🖼️ Logos</b><br>0 missing · 0 external</td>
-<td width="25%" align="center"><b>🔗 Streams</b><br>0 duplicate URLs</td>
-<td width="25%" align="center"><b>🛡️ Audit</b><br>Automated quality checks</td>
-</tr>
-</table>
-
-[![Playlist Update](https://github.com/saeidrahmanbd/BDIX-IPTV/actions/workflows/update-playlist.yml/badge.svg)](https://github.com/saeidrahmanbd/BDIX-IPTV/actions/workflows/update-playlist.yml)
-
-> **Latest audit snapshot:** 912 playlist entries · 628 unique channel IDs · 155 IDs with multiple streams · 0 duplicate URLs · 0 cross-country Backup collisions. See **[Playlist Statistics](Playlist-Statistics)** for the full snapshot and **[Playlist Audit](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/reports/playlist-audit.md)** for detailed results.
+This Wiki is the user guide and maintenance reference for **BDIX-IPTV**.
 
 ---
 
-## 🚀 Quick Start
+# 📺 Main Playlist
 
-<table>
-<tr><td width="72%">
+**[▶️ Open Main M3U Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u)**
 
-### 📡 Main Playlist
+Compatible with **XCIPTV** and other M3U-compatible IPTV players.
 
-```text
-https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u
-```
+## 📥 Quick Access
 
-Copy this remote URL into your IPTV player's **M3U / Remote Playlist / URL Playlist** field.
-
-</td><td width="28%" align="center">
-
-**[📺 Open Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u)**
-
-**[🚀 Quick Start](Quick-Start)**
-
-</td></tr>
-</table>
+- 📺 **[Main M3U Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u)**
+- 🖥️ **[Playlist Studio 3.0](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)**
+- 🛜 **[Xtream Codes](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/xtream/README.md)**
+- 📡 **[EPG Documentation](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/epg/README.md)**
+- ⚙️ **[Sample Configuration](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/examples/sample-config.md)**
+- 📚 **[Documentation](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/docs/README.md)**
+- 📝 **[Changelog](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/docs/CHANGELOG.md)**
 
 ---
 
-## 🖥️ Playlist Studio — v2.8.2
+# 🖥️ Playlist Studio 3.0
 
-<table><tr>
-<td width="38%" valign="top">
+**Playlist Studio 3.0** is the Windows companion application for managing, scanning and playing IPTV playlists.
 
-**Playlist Studio** is the companion Windows application for browsing, editing, checking and playing IPTV playlists.
+### ✨ Features
 
-- View and play channels
-- Organize groups and metadata
-- Manage logos
-- Check streams
-- Export playlists
+- M3U editing and organization
+- Local M3U / M3U URL import
+- IPTV playback
+- Xtream Codes
+- Stalker Portal / MAC
+- Stream scanning
+- EPG and logo management
+- Channel metadata editing
+- Save / Save As
+- Fullscreen playback
+- Excel reporting
+- Portable Windows executable
 
-**[⬇️ Latest Release](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)** · **[📋 All Releases](https://github.com/saeidrahmanbd/BDIX-IPTV/releases)**
+### 🎨 Fluent Dark Interface
 
-</td><td width="62%" align="center">
-<img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/Playlist-Studio-screenshot.png" alt="Playlist Studio v2.8.2" width="100%">
-</td></tr></table>
+![Playlist Studio 3.0 — Fluent Dark Interface](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/playlist-studio-3.0-portable-build/Playlist%20Studio%203.0.png)
 
----
+**[⬇️ Download Playlist Studio 3.0](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)**
 
-<table><tr>
-<td width="50%" valign="top">
-
-## 📊 Playlist Statistics
-
-**Latest automated audit snapshot**
-
-| Metric | Value |
-|---|---:|
-| Entries | **912** |
-| Unique IDs | **628** |
-| Multiple-stream IDs | **155** |
-| Duplicate URLs | **0** |
-| Missing logos | **0** |
-| External logos | **0** |
-| Non-PNG logos | **0** |
-
-**[📊 Full Statistics](Playlist-Statistics)** · **[🔍 Audit Report](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/reports/playlist-audit.md)**
-
-</td><td width="50%" valign="top">
-
-## 🆕 What's New
-
-- 📘 Wiki redesigned as a project dashboard
-- 📡 Added dedicated EPG Guide
-- 🔐 Added Xtream Codes documentation
-- 🛠️ Added Troubleshooting guide
-- 📊 Added automated-audit statistics page
-- 🆕 Added project Changelog
-- 🖥️ Playlist Studio v2.8.2 documented
-
-**[🆕 View Changelog](Changelog)**
-
-</td></tr></table>
+Portable — no Python or separate VLC installation required.
 
 ---
 
-<table><tr>
-<td width="50%" valign="top">
+# 🗂️ Playlist Organization
 
-## 📁 Playlist Structure
+The playlist is organized into:
 
 - 🇧🇩 Bangladesh
-- 🇧🇩 Bangladesh Backup
 - 🇮🇳 Indian Bangla
-- 🇮🇳 Indian Movies
-- 🇮🇳 Indian Music
-- 🇮🇳 Indian Entertainment
-- 🌍 International categories
-- 🏆 Sports
-- 🧒 Kids
-- 🕌 Islamic religious channels
+- 🎬 Indian Movies
+- 🎵 Indian Music
+- 📺 Indian Entertainment
+- 🌍 International
 - 🌿 Documentary & Wildlife
+- 🧒 Kids
+- ☪️ Religious
+- ⚽ Sports
+- 🆕 New Channels
+- 🔁 New Backup
+- 🛟 Backup
+- 🚫 Not Playing
 
-**[📁 Full Playlist Structure](Playlist-Structure)**
-
-</td><td width="50%" valign="top">
-
-## ✨ Playlist Features
-
-- Organized channel categories
-- Stable channel identities
-- Multiple sources where useful
-- Duplicate stream cleanup
-- Repository-hosted PNG logos
-- Automated playlist auditing
-- Backup-country validation
-- Protected primary entries
-- Continuous stream maintenance
-
-**[✨ Full Feature Guide](Playlist-Features)**
-
-</td></tr></table>
+The project focuses on **clean channel identity, consistent metadata, local logos, EPG compatibility and useful backups**.
 
 ---
 
-<table><tr>
-<td width="50%" valign="top">
+# 🔍 Playlist Maintenance
 
-## ▶️ Players & Access
+Regular audits check:
 
-**Compatible players:** XCIPTV · TiviMate · OTT Navigator · IPTV Smarters · VLC · Kodi · PotPlayer · MPV · Lazy IPTV
+- Duplicate stream URLs
+- Duplicate channel numbers
+- Missing `tvg-id`
+- Missing `tvg-chno`
+- Missing logos
+- EPG mapping
+- Channel-name normalization
+- Stream URL structure
+- New channel and backup candidates
 
-**[▶️ Player Guide](Compatible-IPTV-Players)**
+### 🔐 Duplicate URL Rule
 
-**[🔐 Xtream Codes](Xtream-Codes)**
+**Duplicate stream URLs are not allowed.**
 
-</td><td width="50%" valign="top">
-
-## 📡 EPG & Programme Guide
-
-EPG availability depends on XMLTV sources, channel-ID matching and player support.
-
-**[📡 EPG Guide](EPG-Guide)**
-
-**[⚠️ Stream Availability](Stream-Availability)**
-
-</td></tr></table>
+Primary channels and backup entries are checked separately so legitimate backup streams are not unnecessarily removed.
 
 ---
 
-<table><tr>
-<td width="50%" valign="top">
+# 🆕 New Channel Rules
 
-## 🔁 Backup Streams
+Automatic discovery is intentionally conservative.
 
-Alternative sources may be available for the same channel. Backup entries are maintained separately from curated primary entries.
+### Allowed candidates
 
-**[🔁 Backup Streams](Backup-Streams)**
+- 🇧🇩 Bangladeshi channels
+- 🇮🇳 Indian Bangla channels
+- 🎬 Indian movie channels
+- 🎵 Indian music channels
 
-</td><td width="50%" valign="top">
+New primary candidates → **New Channels**
 
-## 🖼️ Channel Logos
+Additional streams → **New Backup**
 
-The project maintains repository-hosted PNG logos and audits their integrity.
+### 🚫 Not automatically added
 
-**[🖼️ Channel Logos](Channel-Logos)**
-
-</td></tr></table>
-
----
-
-## 🛠️ Maintenance & Quality Control
-
-The project automatically checks channel identity, duplicate URLs, metadata consistency, country/Backup collisions and logo integrity. Detailed findings are published in the repository audit report.
-
-**[🛠️ Maintenance](Maintenance)** · **[🛠️ Troubleshooting](Troubleshooting)** · **[📊 Statistics](Playlist-Statistics)**
-
----
-
-## 📚 All Wiki Pages
-
-<table><tr><td width="50%">
-
-### 🚀 Getting Started
-- [🚀 Quick Start](Quick-Start)
-- [🔗 Playlist URL](Playlist-URL)
-- [📁 Playlist Structure](Playlist-Structure)
-- [✨ Playlist Features](Playlist-Features)
-- [▶️ Compatible IPTV Players](Compatible-IPTV-Players)
-- [🔐 Xtream Codes](Xtream-Codes)
-- [📡 EPG Guide](EPG-Guide)
-
-</td><td width="50%">
-
-### 🛠️ Support & Project
-- [🔁 Backup Streams](Backup-Streams)
-- [🖼️ Channel Logos](Channel-Logos)
-- [⚠️ Stream Availability](Stream-Availability)
-- [🛠️ Maintenance](Maintenance)
-- [🛠️ Troubleshooting](Troubleshooting)
-- [📊 Playlist Statistics](Playlist-Statistics)
-- [❓ FAQ](FAQ)
-- [🆕 Changelog](Changelog)
-
-</td></tr></table>
+- Non-Bangladeshi news
+- Sports
+- Religious
+- Kids
+- Proxy/token URLs
+- VOD streams
+- Test/demo streams
+- Clearly unsuitable sources
 
 ---
 
-## 👤 Maintainer
+# 🛟 Backup Streams
 
-**Saeid Rahman** · BDIX-IPTV is a personal IPTV organization and playlist-maintenance project focused on structured, usable and maintainable playlist documentation.
+Backup channels are retained intentionally.
 
+A backup stream may be temporarily unavailable and become functional later.
 
-## 📬 Contact & Support
+> **Backup channels must not be removed simply because they fail during one check.**
 
-Found a broken stream, incorrect channel information, missing logo, EPG problem, or have a suggestion?
+---
 
-- 🐞 [Report an Issue](https://github.com/saeidrahmanbd/BDIX-IPTV/issues)
-- 💬 [Start a Discussion](https://github.com/saeidrahmanbd/BDIX-IPTV/discussions)
-- 📧 [Email Saeid Rahman](mailto:saeidrahman.mkt@gmail.com)
-- 📘 [Facebook](https://www.facebook.com/saeid.rahman.sr)
-- 👤 [GitHub Profile](https://github.com/saeidrahmanbd)
+# 📡 EPG & 🖼️ Logos
 
+The project maintains:
 
-## ⚠️ Disclaimer
+- XMLTV EPG configuration
+- Channel-to-EPG mapping
+- Local repository-hosted logos
+- Missing-logo detection
+- Logo metadata consistency
 
-This repository does **not host or retransmit television channels or video content**. Stream availability and third-party programme information may change without notice. Users are responsible for ensuring that their use of any stream complies with applicable laws and the terms of relevant service providers.
+Local logos are preferred where practical to reduce unnecessary external dependencies.
 
-### ⭐ Useful Links
+---
 
-**[📦 Repository](https://github.com/saeidrahmanbd/BDIX-IPTV)** · **[📺 Latest Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u)** · **[🖥️ Playlist Studio](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)** · **[📋 Releases](https://github.com/saeidrahmanbd/BDIX-IPTV/releases)**
+# 🔎 Stream Verification
 
-> Dashboard statistics are refreshed when the repository audit is updated. The linked audit report is the authoritative current snapshot.
+Stream scans can report:
+
+- **Response**
+- **Unverified**
+- **Restricted**
+- **Dead**
+- **Unreachable**
+- **Unavailable**
+- **Not a stream**
+- **Protected**
+
+A scan result does **not automatically mean a channel should be removed**. Results are reviewed before playlist changes.
+
+---
+
+# 📝 Maintenance Principles
+
+**Practical** — solve real playlist problems.  
+**Accurate** — verify before changing.  
+**Conservative** — protect useful channels and backups.  
+**Transparent** — document important changes.  
+**Organized** — keep metadata, logos, EPG and backups consistent.
+
+---
+
+# 📊 Project Status
+
+| Area | Status |
+|---|---|
+| 📺 Main Playlist | Curated & maintained |
+| 🛟 Backup Streams | Maintained |
+| 🖼️ Logos | Audited & maintained |
+| 📡 EPG | Maintained |
+| 🧹 Metadata | Reviewed |
+| 🔍 Stream Auditing | Supported |
+| 🆕 Channel Discovery | Conservative |
+| 🖥️ Playlist Studio | Version 3.0 |
+
+---
+
+# 🛠️ Playlist Studio Workflow
+
+```text
+Open / Import
+     ↓
+Organize & Edit
+     ↓
+Check Metadata / Logos / EPG
+     ↓
+Scan Streams
+     ↓
+Review Results
+     ↓
+Save / Export
+     ↓
+Play
