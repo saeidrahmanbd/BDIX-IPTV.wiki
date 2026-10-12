@@ -1,83 +1,111 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1><span>📡 BDIX-IPTV Live Project Dashboard</span></h1><p><span>&lt;p align="center"&gt;
-  &lt;img src="</span><a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/Saeid%20Rahman.png"><span>https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/Saeid%20Rahman.png</span></a><span>" alt="BDIX-IPTV — Bangladesh &amp; India IPTV Hub" width="100%"&gt;
-&lt;/p&gt;</span></p><blockquote><p><span>🇧🇩 </span><strong><span>Bangladesh &amp; India IPTV Hub</span></strong><span> · Curated playlists · Channel logos · EPG · Backup streams</span></p></blockquote><h2><span>📺 Main Playlists</span></h2><ul><li><p><a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u"><span>▶️ IPTV-Playlist.m3u</span></a></p></li><li><p><a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/BDIX-Playlist.m3u"><span>▶️ BDIX-Playlist.m3u</span></a></p></li><li><p><a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/NVisionBD-Playlist.m3u"><span>▶️ NVisionBD-Playlist.m3u</span></a></p></li></ul><p><span>Compatible with XCIPTV and other M3U-compatible players.</span></p><h2><span>🖥️ Playlist Studio 5.0</span></h2><p><span>Manage, organize, scan, and play IPTV playlists with the Windows application.</span></p><p><br></p><p><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest"><strong><span>⬇️ Download Playlist Studio 5.0</span></strong></a></p><h2><span>🔗 Quick Links</span></h2><ul><li><p><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/xtream/README.md"><span>Xtream Codes</span></a></p></li><li><p><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/epg/README.md"><span>EPG Documentation</span></a></p></li><li><p><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/docs/README.md"><span>Project Documentation</span></a></p></li><li><p><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/docs/CHANGELOG.md"><span>Changelog</span></a></p></li><li><p><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/actions"><span>GitHub Actions</span></a></p></li><li><p><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/issues"><span>Report an Issue</span></a></p></li></ul><h2><span>🗂️ Playlist Categories</span></h2><p><span>Bangladesh · Indian Bangla · Indian Movies · Indian Music · Indian Entertainment · International · Documentary &amp; Wildlife · Kids · Religious · Sports · Backup · New Channels · New Backup · Not Playing</span></p><h2><span>🔧 Project Maintenance</span></h2>
-Area | Focus
--- | --
-Playlists | Channel organization and stream validation
-Logos | Authentic assets and local hosting
-EPG | Channel mapping and program-guide coverage
-Metadata | Channel IDs, numbers, and naming
-Automation | Playlist maintenance and validation
+<div align="center">
 
-<h2><span>📌 Playlist Attribution</span></h2><p><span>All playlists retain this attribution block immediately after the </span><code><span>#EXTM3U</span></code><span> header:</span></p><pre><code><span>#EXTM3U
-#=================================
-# Developed by: SAEID RAHMAN
-# Facebook: https://www.facebook.com/saeid.rahman.sr
-# Email: saeidrahman.mkt@gmail.com</span></code></pre><h2><span>📬 Contact</span></h2><p><strong><span>SAEID RAHMAN</span></strong><span> · </span><a href="https://www.facebook.com/saeid.rahman.sr"><span>Facebook</span></a><span> · </span><a href="mailto:saeidrahman.mkt@gmail.com"><span>Email</span></a></p><p><strong><span>Repository:</span></strong><span> </span><a href="https://github.com/saeidrahmanbd/BDIX-IPTV"><span>saeidrahmanbd/BDIX-IPTV</span></a></p></body></html><!--EndFragment-->
-</body>
-</html># 📡 BDIX-IPTV Live Project Dashboard
+# 📡 BDIX-IPTV Live Project Dashboard
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/Saeid%20Rahman.png" alt="BDIX-IPTV — Bangladesh & India IPTV Hub" width="100%">
-</p>
+![BDIX-IPTV — Bangladesh & India IPTV Hub](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/Saeid%20Rahman.png)
 
-> 🇧🇩 **Bangladesh & India IPTV Hub** · Curated playlists · Channel logos · EPG · Backup streams
+### 🇧🇩 Bangladesh & India IPTV Hub 🇮🇳
+**Curated Playlists · Channel Logos · EPG · Backup Streams**
+
+[![Stars](https://img.shields.io/github/stars/saeidrahmanbd/BDIX-IPTV?style=for-the-badge&logo=github&color=gold)](https://github.com/saeidrahmanbd/BDIX-IPTV/stargazers)
+[![Forks](https://img.shields.io/github/forks/saeidrahmanbd/BDIX-IPTV?style=for-the-badge&logo=github&color=blue)](https://github.com/saeidrahmanbd/BDIX-IPTV/network/members)
+[![Issues](https://img.shields.io/github/issues/saeidrahmanbd/BDIX-IPTV?style=for-the-badge&color=red)](https://github.com/saeidrahmanbd/BDIX-IPTV/issues)
+[![Last Commit](https://img.shields.io/github/last-commit/saeidrahmanbd/BDIX-IPTV?style=for-the-badge&color=green)](https://github.com/saeidrahmanbd/BDIX-IPTV/commits/main)
+
+</div>
+
+---
+
+## ✨ Highlights
+
+| 📂 Organized | 🧹 Clean | 🖼️ Local Logos | 💾 Backup | 📅 EPG | 🔄 Updates |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| Channel categories | Tidy metadata | Hosted in-repo | Backup streams | Guide support | Regular maintenance |
+
+> 📺 **Works with XCIPTV** and any player that supports M3U playlists.
+
+---
 
 ## 📺 Main Playlists
 
-- [[▶️ IPTV-Playlist.m3u](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u)](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u)
-- [[▶️ BDIX-Playlist.m3u](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/BDIX-Playlist.m3u)](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/BDIX-Playlist.m3u)
-- [[▶️ NVisionBD-Playlist.m3u](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/NVisionBD-Playlist.m3u)](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/NVisionBD-Playlist.m3u)
+| Playlist | Link |
+|:---|:---|
+| ▶️ **IPTV Playlist** | [`IPTV-Playlist.m3u`](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) |
+| ▶️ **BDIX Playlist** | [`BDIX-Playlist.m3u`](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/BDIX-Playlist.m3u) |
+| ▶️ **NVisionBD Playlist** | [`NVisionBD-Playlist.m3u`](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/NVisionBD-Playlist.m3u) |
 
-Compatible with XCIPTV and other M3U-compatible players.
+> 💡 **Tip:** Right-click a link → *Copy link address*, then paste it into your IPTV player.
+
+---
 
 ## 🖥️ Playlist Studio 5.0
 
-Manage, organize, scan, and play IPTV playlists with the Windows application.
+Manage, scan, organize, and play IPTV playlists on Windows.
 
-![Playlist Studio](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/playlist-studio-3.0-portable-build/Playlist%20Studio%203.0.png)
+<div align="center">
 
-**[[⬇️ Download Playlist Studio 5.0](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)**
+### [⬇️ Download Playlist Studio 5.0](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)
+
+</div>
+
+---
 
 ## 🔗 Quick Links
 
-- [[Xtream Codes](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/xtream/README.md)](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/xtream/README.md)
-- [[EPG Documentation](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/epg/README.md)](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/epg/README.md)
-- [[Project Documentation](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/docs/README.md)](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/docs/README.md)
-- [[Changelog](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/docs/CHANGELOG.md)](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/docs/CHANGELOG.md)
-- [[GitHub Actions](https://github.com/saeidrahmanbd/BDIX-IPTV/actions)](https://github.com/saeidrahmanbd/BDIX-IPTV/actions)
-- [[Report an Issue](https://github.com/saeidrahmanbd/BDIX-IPTV/issues)](https://github.com/saeidrahmanbd/BDIX-IPTV/issues)
+| | | |
+|:---|:---|:---|
+| 🔑 [Xtream Codes](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/xtream/README.md) | 📅 [EPG Documentation](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/epg/README.md) | 📖 [Project Documentation](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/docs/README.md) |
+| 📝 [Changelog](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/docs/CHANGELOG.md) | ⚙️ [GitHub Actions](https://github.com/saeidrahmanbd/BDIX-IPTV/actions) | 🐞 [Report an Issue](https://github.com/saeidrahmanbd/BDIX-IPTV/issues) |
+
+---
 
 ## 🗂️ Playlist Categories
 
-Bangladesh · Indian Bangla · Indian Movies · Indian Music · Indian Entertainment · International · Documentary & Wildlife · Kids · Religious · Sports · Backup · New Channels · New Backup · Not Playing
+| | | | |
+|:---|:---|:---|:---|
+| 🇧🇩 Bangladesh | 🎭 Indian Bangla | 🎬 Indian Movies | 🎵 Indian Music |
+| 📺 Indian Entertainment | 🌍 International | 🦁 Documentary & Wildlife | 🧸 Kids |
+| 🕌 Religious | ⚽ Sports | 💾 Backup | 🆕 New Channels |
+| 🆕💾 New Backup | ⛔ Not Playing | | |
+
+---
 
 ## 🔧 Project Maintenance
 
 | Area | Focus |
-|---|---|
-| Playlists | Channel organization and stream validation |
-| Logos | Authentic assets and local hosting |
-| EPG | Channel mapping and program-guide coverage |
-| Metadata | Channel IDs, numbers, and naming |
-| Automation | Playlist maintenance and validation |
+|:---|:---|
+| 📋 **Playlists** | Organization and stream validation |
+| 🖼️ **Logos** | Authentic assets and local hosting |
+| 📅 **EPG** | Channel mapping and coverage |
+| 🏷️ **Metadata** | Channel IDs, numbers, and naming |
+| 🤖 **Automation** | Playlist maintenance and validation |
+
+---
 
 ## 📌 Playlist Attribution
 
-All playlists retain this attribution block immediately after the `#EXTM3U` header:
+> ⚠️ All playlists **must** retain this attribution block immediately after the `#EXTM3U` header:
 
-```m3u
+```text
 #EXTM3U
 #=================================
 # Developed by: SAEID RAHMAN
-# [Facebook](https://www.facebook.com/saeid.rahman.sr): https://www.facebook.com/saeid.rahman.sr
-# [Email](mailto:saeidrahman.mkt@gmail.com): saeidrahman.mkt@gmail.com
+# Facebook: https://www.facebook.com/saeid.rahman.sr
+# Email: saeidrahman.mkt@gmail.com
 ```
+
+---
 
 ## 📬 Contact
 
-**SAEID RAHMAN** · [Facebook](https://www.facebook.com/saeid.rahman.sr) · [Email](mailto:saeidrahman.mkt@gmail.com)
+<div align="center">
 
-**Repository:** [[saeidrahmanbd/BDIX-IPTV](https://github.com/saeidrahmanbd/BDIX-IPTV)](https://github.com/saeidrahmanbd/BDIX-IPTV)
+**👤 SAEID RAHMAN**
+
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/saeid.rahman.sr)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saeidrahman.mkt@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saeidrahmanbd/BDIX-IPTV)
+
+⭐ *If this project helps you, please give the repository a star!* ⭐
+
+</div>
