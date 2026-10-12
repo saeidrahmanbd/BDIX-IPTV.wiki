@@ -19,7 +19,7 @@ Compatible with **XCIPTV** and other M3U-compatible IPTV players.
 ## 📥 Quick Access
 
 - 📺 **[Main M3U Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u)**
-- 🖥️ **[Playlist Studio 3.0](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)**
+- 🖥️ **[Playlist Studio 5.0](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)**
 - 🛜 **[Xtream Codes](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/xtream/README.md)**
 - 📡 **[EPG Documentation](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/epg/README.md)**
 - ⚙️ **[Sample Configuration](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/examples/sample-config.md)**
@@ -28,9 +28,9 @@ Compatible with **XCIPTV** and other M3U-compatible IPTV players.
 
 ---
 
-# 🖥️ Playlist Studio 3.0
+# 🖥️ Playlist Studio 5.0
 
-**Playlist Studio 3.0** is the Windows companion application for managing, scanning and playing IPTV playlists.
+**Playlist Studio 5.0** is the Windows companion application for managing, scanning and playing IPTV playlists.
 
 ### ✨ Features
 
@@ -47,11 +47,9 @@ Compatible with **XCIPTV** and other M3U-compatible IPTV players.
 - Excel reporting
 - Portable Windows executable
 
-### 🎨 Fluent Dark Interface
+![Playlist Studio 5.0](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/playlist-studio-3.0-portable-build/Playlist%20Studio%203.0.png)
 
-![Playlist Studio 3.0 — Fluent Dark Interface](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/playlist-studio-3.0-portable-build/Playlist%20Studio%203.0.png)
-
-**[⬇️ Download Playlist Studio 3.0](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)**
+**[⬇️ Download Playlist Studio 5.0](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)**
 
 Portable — no Python or separate VLC installation required.
 
@@ -74,7 +72,6 @@ The playlist is organized into:
 - 🆕 New Channels
 - 🔁 New Backup
 - 🛟 Backup
-- 🚫 Not Playing
 
 The project focuses on **clean channel identity, consistent metadata, local logos, EPG compatibility and useful backups**.
 
@@ -102,44 +99,6 @@ Primary channels and backup entries are checked separately so legitimate backup 
 
 ---
 
-# 🆕 New Channel Rules
-
-Automatic discovery is intentionally conservative.
-
-### Allowed candidates
-
-- 🇧🇩 Bangladeshi channels
-- 🇮🇳 Indian Bangla channels
-- 🎬 Indian movie channels
-- 🎵 Indian music channels
-
-New primary candidates → **New Channels**
-
-Additional streams → **New Backup**
-
-### 🚫 Not automatically added
-
-- Non-Bangladeshi news
-- Sports
-- Religious
-- Kids
-- Proxy/token URLs
-- VOD streams
-- Test/demo streams
-- Clearly unsuitable sources
-
----
-
-# 🛟 Backup Streams
-
-Backup channels are retained intentionally.
-
-A backup stream may be temporarily unavailable and become functional later.
-
-> **Backup channels must not be removed simply because they fail during one check.**
-
----
-
 # 📡 EPG & 🖼️ Logos
 
 The project maintains:
@@ -151,23 +110,6 @@ The project maintains:
 - Logo metadata consistency
 
 Local logos are preferred where practical to reduce unnecessary external dependencies.
-
----
-
-# 🔎 Stream Verification
-
-Stream scans can report:
-
-- **Response**
-- **Unverified**
-- **Restricted**
-- **Dead**
-- **Unreachable**
-- **Unavailable**
-- **Not a stream**
-- **Protected**
-
-A scan result does **not automatically mean a channel should be removed**. Results are reviewed before playlist changes.
 
 ---
 
