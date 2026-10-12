@@ -45,7 +45,7 @@ Manage, scan, organize, and play IPTV playlists on Windows.
 <div align="center">
 
 ### [⬇️ Download Playlist Studio 5.0](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)
-
+![Playlist Studio 5.0](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/Playlist%20Studio%205.0.png)
 </div>
 
 ---
