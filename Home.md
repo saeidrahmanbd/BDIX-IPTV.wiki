@@ -32,7 +32,6 @@
 |:---|:---|
 | ▶️ **IPTV Playlist** | [`IPTV-Playlist.m3u`](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) |
 | ▶️ **BDIX Playlist** | [`BDIX-Playlist.m3u`](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/BDIX-Playlist.m3u) |
-| ▶️ **NVisionBD Playlist** | [`NVisionBD-Playlist.m3u`](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/NVisionBD-Playlist.m3u) |
 
 > 💡 **Tip:** Right-click a link → *Copy link address*, then paste it into your IPTV player.
 
