@@ -2,7 +2,7 @@
 
 # 📡 BDIX-IPTV Live Project Dashboard
 
-![BDIX-IPTV — Bangladesh & India IPTV Hub](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/Saeid%20Rahman.png)
+![BDIX-IPTV — Bangladesh & India IPTV Hub](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/refs/heads/main/assets/iptv-project-showcase-2026-10-22.svg)
 
 ### 🇧🇩 Bangladesh & India IPTV Hub 🇮🇳
 **Curated Playlists · Channel Logos · EPG · Backup Streams**
