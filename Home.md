@@ -2,7 +2,7 @@
 
 # 📡 BDIX-IPTV Live Project Dashboard
 
-![BDIX-IPTV — Bangladesh & India IPTV Hub](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/refs/heads/main/assets/iptv-project-showcase-2026-10-22.svg)
+![BDIX-IPTV — Bangladesh & India IPTV Hub](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/assets/iptv-project-showcase.svg)
 
 ### 🇧🇩 Bangladesh & India IPTV Hub 🇮🇳
 **Curated Playlists · Channel Logos · EPG · Backup Streams**
@@ -31,7 +31,6 @@
 | Playlist | Link |
 |:---|:---|
 | ▶️ **IPTV Playlist** | [`IPTV-Playlist.m3u`](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) |
-| ▶️ **BDIX Playlist** | [`BDIX-Playlist.m3u`](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/BDIX-Playlist.m3u) |
 | ▶️ **International Playlist** | [`International-Playlist.m3u`](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/refs/heads/main/International-Playlist.m3u) |
 
 > 💡 **Tip:** Right-click a link → *Copy link address*, then paste it into your IPTV player.
@@ -45,7 +44,7 @@ Manage, scan, organize, and play IPTV playlists on Windows.
 <div align="center">
 
 ### [⬇️ Download Playlist Studio 5.0](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/latest)
-![Playlist Studio 5.0](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/Playlist%20Studio%205.0.png)
+![Playlist Studio 5.0](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/assets/playlist-studio-5.png)
 </div>
 
 ---
